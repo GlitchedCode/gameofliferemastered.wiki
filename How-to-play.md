@@ -1,3 +1,5 @@
+[<- Home](https://github.com/GlitchedCode/gameofliferemastered/wiki)
+
 ## Controls
 
 - Drag the mouse inside the window to move the view around the board
