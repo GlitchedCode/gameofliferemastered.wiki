@@ -1,4 +1,4 @@
-My OOP university project, Game of Life: Remastered is a reimagined version of the game of [*Life*](https://en.wikipedia.org/wiki/Conway's_Game_of_Life) originally invented by John Horton Conway.
+My OOP university project, Game of Life: Remastered is a reimagined version of the [*Life*](https://en.wikipedia.org/wiki/Conway's_Game_of_Life) cellular automaton originally invented by John Horton Conway.
 The game supports all desktop systems (I hope), and needs Java 8 Runtime Environment to run.
 
 ## Contents
