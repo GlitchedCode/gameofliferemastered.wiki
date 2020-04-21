@@ -1,9 +1,3 @@
-### Contents
-
-- Controls
-- Rules
-- Adding new content
-
 ### What it's all about
 
 Game of Life: Remastered is a reimagined version of the game of [*Life*](https://en.wikipedia.org/wiki/Conway's_Game_of_Life) originally invented by John Horton Conway that aims to expand the original ruleset and to add new kinds of units and states.
