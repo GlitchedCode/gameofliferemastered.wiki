@@ -1,3 +1,5 @@
+[<- Home](https://github.com/GlitchedCode/gameofliferemastered/wiki)
+
 ## States
 
 An Unit's state will directly affect these actions:
