@@ -6,8 +6,8 @@ As the game is developed following OOP principles, each unit's Species determine
 
 + **Starting Health Points** (HP): if these go to zero, the unit dies.
 + **Population and Hostility Rules**: if one or both of these Rules' requirements are not met, the unit loses 1HP.
-+ **Attack Rule**: if this Rule's requirements are met, the unit may attack a neighboring unit in the specified direction (*refer to [How the game works](https://github.com/GlitchedCode/gameofliferemastered/wiki/How-the-game-works)*).
-+ **Reproduction Rule**: if this Rule's requirements are met, the unit may play a role in giving birth to a neighboring unit in the specified direction (*refer to [How the game works](https://github.com/GlitchedCode/gameofliferemastered/wiki/How-the-game-works)*).
++ **Attack and Reproduction functions**: functions that determine if the unit can attack or give birth to a neighboring unit in a given direction (*refer to [How the game works](https://github.com/GlitchedCode/gameofliferemastered/wiki/How-the-game-works)*).
++ **Reproduction Rule**: if this Rule's population requirements are met, a new unit may be born in a neighboring empty square.
 + **Independent Action**: a set of actions performed by the unit at the end of the turn if its HP will not change in the following turn.
 
 ## Rules
