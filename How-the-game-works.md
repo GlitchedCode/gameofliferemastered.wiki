@@ -2,7 +2,7 @@
 
 ## Similarities to the original *Life*
 
-Like the original game of *Life*, this is a *zero-player game* in which only the board's initial state needs to set by the user. After the game starts, time moves in the form of discrete turns and all units obey to a fixed set of rules, so that there is no board state in which the simulation has to stop. The board is two-dimensional, all units fit into a single square and can interact with all neighboring units (according to [*Moore's neighborhood*](https://www.conwaylife.com/wiki/Moore_neighbourhood)).
+Like the original game of *Life*, this is a *zero-player game* in which only the board's initial state needs to set by the user. After the game starts, time moves in the form of discrete turns and all units obey to a fixed set of rules, so that there is no board state in which the simulation has to stop. The board is two-dimensional, all units fit into a single square and can interact with all neighboring units (see [Neighborhood](https://github.com/GlitchedCode/gameofliferemastered/wiki/How-the-game-works#Neighborhood)).
 
 ## Units
 
@@ -12,6 +12,12 @@ As opposed to ordinary cells in cellular automatons, **Units** are what the game
 + **State**: An unit's State applies variations to its behavior.
 + **Rules**: The direct implementation of reproduction and population rules in cellular automatons, which are also used to compute results of attacking units.
 + **Independent Action**: If certain requirements are met, an unit may perform an additional action that only affects itself.
+
+## Neighborhood
+
+[*Moore's neighborhood*](https://www.conwaylife.com/wiki/Moore_neighbourhood) is used to determine a unit's neighbors, which are passed to each unit when the game transitions to a new turn using an Array. The position in the array also defines the neighboring unit's *direction* relative to the processed unit. The following diagram illustrates the game's convention.
+
+![](https://github.com/GlitchedCode/gameofliferemastered/blob/master/screenshot.png)
 
 ## Moving to the next turn
 
