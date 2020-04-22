@@ -5,6 +5,6 @@ The game supports all desktop systems (I hope), and needs Java 8 Runtime Environ
 
 - [Game of Life: Remastered](https://github.com/GlitchedCode/gameofliferemastered/wiki/Game-of-Life:-Remastered)
 - [How to play](https://github.com/GlitchedCode/gameofliferemastered/wiki/How-to-play)
-- [How the game works]()
+- [How the game works](https://github.com/GlitchedCode/gameofliferemastered/wiki/How-the-game-works)
 - [Species, Rules and States](https://github.com/GlitchedCode/gameofliferemastered/wiki/Species,-Rules-and-States)
 - [Building from source and adding new content](https://github.com/GlitchedCode/gameofliferemastered/wiki/Building-from-source-and-adding-new-content)
