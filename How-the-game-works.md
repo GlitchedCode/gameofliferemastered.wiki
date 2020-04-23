@@ -17,7 +17,7 @@ As opposed to ordinary cells in cellular automatons, **Units** are what the game
 
 [*Moore's neighborhood*](https://www.conwaylife.com/wiki/Moore_neighbourhood) is used to determine a unit's neighbors, which are passed to each unit when the game transitions to a new turn using an Array. The position in the array also defines the neighboring unit's *direction* relative to the processed unit. The following diagram illustrates the game's convention for creating the aforementioned arrays.
 
-![](https://github.com/GlitchedCode/gameofliferemastered/blob/master/neighborhood.png)
+![](https://user-images.githubusercontent.com/13611953/80110042-8a3f5000-857e-11ea-8371-13dac2239327.png "Neighborhood")
 
 ## Moving to the next turn
 
